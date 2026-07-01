@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR6a0059/v1
+canonical_location: https://kanripo.org/bkk/KR6a0059/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 諸法本經
+  identifiers:
+    alt_id:
+    - T01n0059
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T01/T01n0059.xml
+    old_id: T01n0059
+  edition:
+    short: bkk
+editions:
+- {short: 宋, label: 宋, source_xml_id: wit1}
+- {short: 元, label: 元, source_xml_id: wit2}
+- {short: 明, label: 明, source_xml_id: wit3}
+assets:
+  parts:
+  - {seq: 0, filename: KR6a0059_000.yaml, hash: 'sha256:3ab57bc3a805a9ece4eb9e976b49579cb9f07dad50a32da67274b1247a2d4bb2'}
+  - {seq: 1, filename: KR6a0059_001.yaml, hash: 'sha256:0eb2d152b3ba41908979f33118960f0f277a8a7f1a619762eae0ccfbaa526350'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6a0059_000.markers.yaml, hash: 'sha256:484b096f14d7ba7453afee906a8078af312aaf854aac49317498ff821b8aa025'}
+  - {seq: 1, role: markers, filename: assets/KR6a0059_001.markers.yaml, hash: 'sha256:4c93354339ecaebcaabce0c24aacd21bbc723c0db4f6127bf5ab89aa8d5024fd'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6a0059_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 303
+  label: 佛說諸法本經出《中阿含》別翻
+  type: juan
+  level: 1
+hash: sha256:23296a3cf3706bf367fa57003c44d06efa483ac459bbb698533b98f3348e3548
