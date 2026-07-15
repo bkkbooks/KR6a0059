@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6a0059/v1
 canonical_location: https://kanripo.org/bkk/KR6a0059/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 諸法本經
   identifiers:
@@ -15,16 +15,22 @@ metadata:
   edition:
     short: bkk
 editions:
-- {short: 宋, label: 宋, source_xml_id: wit1}
-- {short: 元, label: 元, source_xml_id: wit2}
-- {short: 明, label: 明, source_xml_id: wit3}
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
 assets:
   parts:
   - {seq: 0, filename: KR6a0059_000.yaml, hash: 'sha256:3ab57bc3a805a9ece4eb9e976b49579cb9f07dad50a32da67274b1247a2d4bb2'}
-  - {seq: 1, filename: KR6a0059_001.yaml, hash: 'sha256:0eb2d152b3ba41908979f33118960f0f277a8a7f1a619762eae0ccfbaa526350'}
+  - {seq: 1, filename: KR6a0059_001.yaml, hash: 'sha256:81bcd90a96f4a45e9dce030c130522afb1d630f90366d9d8dc1a033b65eabbc2'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6a0059_000.markers.yaml, hash: 'sha256:484b096f14d7ba7453afee906a8078af312aaf854aac49317498ff821b8aa025'}
-  - {seq: 1, role: markers, filename: assets/KR6a0059_001.markers.yaml, hash: 'sha256:4c93354339ecaebcaabce0c24aacd21bbc723c0db4f6127bf5ab89aa8d5024fd'}
+  - {seq: 1, role: markers, filename: assets/KR6a0059_001.markers.yaml, hash: 'sha256:76933bb351d579c6534ae9ff148c4da6e4aed14aff0c3169a0e1415f40092249'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,4 +42,7 @@ table_of_contents:
   label: 佛說諸法本經出《中阿含》別翻
   type: juan
   level: 1
-hash: sha256:23296a3cf3706bf367fa57003c44d06efa483ac459bbb698533b98f3348e3548
+hash: sha256:b27dc4cdc7fc20cb1667d031f4125989c93f18fc06a0aef75158da85dfb0f136
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

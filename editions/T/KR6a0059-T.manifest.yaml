@@ -25,7 +25,13 @@ assets:
   - {seq: 0, role: markers, filename: assets/KR6a0059_000-T.markers.yaml, hash: 'sha256:cd9ad6b65b479011364bcbb139df4bd0b6c5524ea80b304a5f22f516c6685673'}
   - {seq: 1, role: markers, filename: assets/KR6a0059_001-T.markers.yaml, hash: 'sha256:951faef4986e4012f5fe5227d9f35c2f1273c2a5f30c9daf8d80d35e8b71c241'}
 table_of_contents:
-- ref: {seq: 1, marker_id: KR6a0059_T_001-juan-start, span: [body, 0, 303]}
+- ref:
+    seq: 1
+    marker_id: KR6a0059_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 303
   label: 佛說諸法本經出《中阿含》別翻
   type: juan
   level: 1
