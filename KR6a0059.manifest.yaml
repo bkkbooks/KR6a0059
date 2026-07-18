@@ -29,7 +29,7 @@ assets:
   - {seq: 0, filename: KR6a0059_000.yaml, hash: 'sha256:3ab57bc3a805a9ece4eb9e976b49579cb9f07dad50a32da67274b1247a2d4bb2'}
   - {seq: 1, filename: KR6a0059_001.yaml, hash: 'sha256:81bcd90a96f4a45e9dce030c130522afb1d630f90366d9d8dc1a033b65eabbc2'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6a0059_000.markers.yaml, hash: 'sha256:484b096f14d7ba7453afee906a8078af312aaf854aac49317498ff821b8aa025'}
+  - {seq: 0, role: markers, filename: assets/KR6a0059_000.markers.yaml, hash: 'sha256:15c161b279a21eeb08590a8fdc602a97d9301fc4c91f7a8f3112e11b002d52c9'}
   - {seq: 1, role: markers, filename: assets/KR6a0059_001.markers.yaml, hash: 'sha256:76933bb351d579c6534ae9ff148c4da6e4aed14aff0c3169a0e1415f40092249'}
 table_of_contents:
 - ref:
@@ -42,7 +42,7 @@ table_of_contents:
   label: 佛說諸法本經出《中阿含》別翻
   type: juan
   level: 1
-hash: sha256:b27dc4cdc7fc20cb1667d031f4125989c93f18fc06a0aef75158da85dfb0f136
+hash: sha256:08b7cb98f07a215365608283954e45d53652c9ee0e4671afd18eb4dbd253d7a7
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
